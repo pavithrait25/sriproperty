@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
@@ -291,7 +291,7 @@
       <div class="footer-grid">
         <div class="footer-col">
           <div class="brand-logo" style="margin-bottom: 12px;">
-            <img src="assets/images/logo.png" alt="Sri Properties Logo">
+            <img src="./logo.png" alt="Sri Properties Logo">
             <div class="brand-text-block">
               <span class="brand-title">SRI <span>PROPERTIES</span></span>
               <span class="brand-subtitle">Luxury Real Estate</span>
@@ -359,8 +359,8 @@
     <i class="fab fa-whatsapp"></i>
   </a>
 
-  <script src="js/properties-data.js"></script>
-  <script src="js/main.js"></script>
+  <script src="./properties-data.js"></script>
+  <script src="./main.js"></script>
   <script>
     let currentProp = null;
 
@@ -400,7 +400,7 @@
         mainImg.src = currentProp.images[0];
         mainImg.onerror = function () {
             this.onerror = null;
-            this.src = 'assets/images/placeholder.jpg';   // put any default image here
+            this.src = './placeholder.jpg';   // put any default image here
         };
       mainImg.alt = currentProp.title;
 
