@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Details – Sri Properties | Luxury Real Estate Hosur</title>
+  <meta name="description" content="View comprehensive details, high-resolution photo galleries, floor plans, amenities, and owner contact details on Sri Properties.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="header-topbar">
+    <div class="container topbar-content">
+      <div class="topbar-info">
+        <a href="tel:9566750694"><i class="fas fa-phone-alt"></i> +91 9566750694</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@sriproperties.com"
+           target="_blank">
+            Contact@SriProperties.com
+        </a>
+        <span><i class="fas fa-map-marker-alt"></i> Sri Property, Hosur, Tamil Nadu, India</span>
+      </div>
+      <div class="topbar-badge">
+        <i class="fas fa-shield-alt"></i> 100% Verified Legal Documents
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav class="site-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/logo.png" alt="Sri Properties Logo">
+        <div class="brand-text-block">
+          <span class="brand-title">SRI <span>PROPERTIES</span></span>
+          <span class="brand-subtitle">Luxury Real Estate</span>
+        </div>
+      </a>
+
+      <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="buy.html" class="nav-link active">Buy Property</a>
+        <a href="rent.html" class="nav-link">Rent Property</a>
+        <a href="sell.html" class="nav-link">Sell Property</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="tel:9566750694" class="nav-contact-item">
+          <i class="fas fa-phone-volume"></i> 9566750694
+        </a>
+        <a href="contact.html" class="btn btn-primary nav-cta">Get in Touch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Details Hero Header -->
+  <section class="details-hero">
+    <div class="container">
+      <div class="details-breadcrumb">
+        <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size: 0.75rem;"></i>
+        <a href="buy.html">Properties</a> <i class="fas fa-chevron-right" style="font-size: 0.75rem;"></i>
+        <span id="breadcrumb-title">Property Details</span>
+      </div>
+
+      <div class="details-header-row">
+        <div>
+          <span class="section-tag" id="prop-category-badge">Luxury Category</span>
+          <h1 class="details-title" id="prop-title">Loading Property...</h1>
+          <p class="details-address"><i class="fas fa-map-marker-alt text-sky"></i> <span id="prop-address">Sri Property, Hosur, Tamil Nadu, India</span></p>
+        </div>
+        <div class="details-price-badge">
+          <span style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase;">Offering Price</span>
+          <div class="price-main" id="prop-price">₹--</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Gallery Section -->
+  <section class="gallery-container">
+    <div class="container">
+      <div class="gallery-grid">
+        <img id="main-gallery-img" class="gallery-main-img" src="" alt="Property Main Image">
+        <div class="gallery-thumbs-col" id="gallery-thumbs">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content: Specs, Description, Amenities -->
+  <section class="details-content-container">
+    <div class="container">
+      <div class="details-content-grid">
+        
+        <!-- Key Overview Specs, Description, Amenities -->
+        <div class="details-main-col">
+          
+          <!-- Key Overview Specs -->
+          <div class="overview-cards-row">
+            <div class="overview-box">
+              <i class="fas fa-bed"></i>
+              <span>Bedrooms</span>
+              <strong id="spec-beds">--</strong>
+            </div>
+            <div class="overview-box">
+              <i class="fas fa-bath"></i>
+              <span>Bathrooms</span>
+              <strong id="spec-baths">--</strong>
+            </div>
+            <div class="overview-box">
+              <i class="fas fa-vector-square"></i>
+              <span>Built-Up Area</span>
+              <strong id="spec-area">-- sq.ft</strong>
+            </div>
+            <div class="overview-box">
+              <i class="fas fa-car"></i>
+              <span>Parking</span>
+              <strong id="spec-parking">Available</strong>
+            </div>
+            <div class="overview-box">
+              <i class="fas fa-compass"></i>
+              <span>Direction</span>
+              <strong>Vaastu Compliant</strong>
+            </div>
+          </div>
+
+          <!-- Description Block -->
+          <div class="detail-section-block">
+            <h3>Property Description</h3>
+            <p id="prop-description" style="color: var(--text-muted); line-height: 1.8; font-size: 1.02rem;">
+              Loading description...
+            </p>
+          </div>
+
+          <!-- Amenities Block -->
+          <div class="detail-section-block">
+            <h3>Property Amenities & Highlights</h3>
+            <div class="amenities-list" id="prop-amenities">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Property Location & Listing Consultant Two-Column Section (60% / 40%) -->
+  <section class="details-loc-consultant-section" id="location-consultant-section">
+    <div class="container">
+      <div class="loc-consultant-grid">
+        
+        <!-- Left Column (60% width): Property Location & Interactive Google Map -->
+        <div class="loc-map-col">
+          <div class="luxury-loc-card">
+            <div class="loc-card-header">
+              <div class="loc-header-meta">
+                <span class="loc-badge"><i class="fas fa-map-marked-alt text-gold"></i> Property Location</span>
+                <h3 class="loc-title">Location & Surroundings</h3>
+              </div>
+              <a id="open-in-maps-link" href="https://maps.google.com/?q=Hosur,Tamil+Nadu,India" target="_blank" rel="noopener noreferrer" class="btn-open-in-maps" title="Open this location in Google Maps">
+                <i class="fas fa-arrow-up-right-from-square"></i> Open in Maps
+              </a>
+            </div>
+            
+            <div class="loc-address-bar">
+              <div class="loc-address-icon">
+                <i class="fas fa-location-dot"></i>
+              </div>
+              <div class="loc-address-text-wrap">
+                <span class="loc-address-label">Property Address</span>
+                <p id="map-address-display" class="loc-address-value">Sri Property, Hosur, Tamil Nadu, India. Situated in an exceptional high-growth residential & commercial corridor with supreme highway accessibility.</p>
+              </div>
+            </div>
+
+            <div class="map-embed-container" onclick="this.classList.add('active')" onmouseleave="this.classList.remove('active')">
+              <div class="map-interactive-badge">
+                <i class="fas fa-hand-pointer"></i> Interactive Map
+              </div>
+              <iframe 
+                id="maps-iframe"
+                src="https://maps.google.com/maps?q=Hosur,Tamil+Nadu,India&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Google Maps Location - Hosur, Tamil Nadu, India">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column (40% width): Professional Listing Consultant Card -->
+        <div class="consultant-col">
+          <div class="luxury-consultant-card">
+            
+            <div class="consultant-card-top">
+              <div class="consultant-header-tag">
+                <span class="consultant-tag-pill"><i class="fas fa-shield-halved text-gold"></i> Official Listing Consultant</span>
+              </div>
+
+              <div class="consultant-profile-row">
+                <div class="consultant-avatar-box">
+                  <img src="assets/images/profile 1.jpg" alt="Owner Pavithra" class="consultant-photo" onerror="this.style.display='none'; document.getElementById('consultant-icon-fallback').style.display='flex';">
+                  <div id="consultant-icon-fallback" class="consultant-avatar-fallback" style="display: none;">
+                    <i class="fas fa-user-tie"></i>
+                  </div>
+                  <span class="consultant-status-indicator" title="Available for consultation"></span>
+                </div>
+
+                <div class="consultant-info-box">
+                  <span class="consultant-company-tag">SRI PROPERTIES</span>
+                  <h4 class="consultant-name">Owner Pavithra</h4>
+                  <p class="consultant-role">Founder & Principal Real Estate Consultant</p>
+                  <div class="consultant-location"><i class="fas fa-map-marker-alt text-gold"></i> Hosur, Tamil Nadu</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="consultant-contact-panel">
+              <div class="consultant-phone-block">
+                <span class="phone-block-label"><i class="fas fa-phone-volume text-gold"></i> Direct Line & Support</span>
+                <a id="consultant-phone-link" href="tel:9566750694" class="phone-number-display" title="Call Owner Pavithra">
+                  <span class="phone-main">9566750694</span>
+                  <span class="phone-country">+91 (India)</span>
+                </a>
+              </div>
+
+              <div class="consultant-actions">
+                <a id="btn-call-agent" href="tel:9566750694" class="btn-consultant btn-call-now" title="Direct Phone Call">
+                  <i class="fas fa-phone-alt"></i> Call Now
+                </a>
+                <a id="btn-whatsapp-agent" href="https://wa.me/919566750694" target="_blank" rel="noopener noreferrer" class="btn-consultant btn-whatsapp-now" title="Instant WhatsApp Message">
+                  <i class="fab fa-whatsapp"></i> WhatsApp Contact
+                </a>
+              </div>
+            </div>
+
+            <div class="consultant-trust-features">
+              <div class="trust-feature-item">
+                <i class="fas fa-file-shield text-gold"></i>
+                <span>100% Verified Legal Documents & Clear Titles</span>
+              </div>
+              <div class="trust-feature-item">
+                <i class="fas fa-handshake text-gold"></i>
+                <span>Direct Owner Negotiations • Zero Brokerage</span>
+              </div>
+              <div class="trust-feature-item">
+                <i class="fas fa-calendar-check text-gold"></i>
+                <span>Immediate Site Visits & Property Tours</span>
+              </div>
+            </div>
+
+            <div class="consultant-card-footer">
+              <span class="consultant-response-time"><i class="fas fa-bolt text-gold"></i> Prompt Response • Hosur Specialist</span>
+              <span style="color: var(--accent-gold-light); font-size: 0.78rem; font-weight: 600;"><i class="fas fa-circle-check"></i> Verified</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile Sticky Contact Action Bar -->
+  <div class="mobile-sticky-action-bar">
+    <div class="mobile-agent-mini">
+      <div class="mobile-agent-avatar"><i class="fas fa-user-tie"></i></div>
+      <div class="mobile-agent-text">
+        <span class="mobile-agent-title">Listing Consultant</span>
+        <strong>Owner Pavithra</strong>
+      </div>
+    </div>
+    <div class="mobile-agent-btns">
+      <a href="tel:9566750694" class="btn btn-navy btn-sm"><i class="fas fa-phone-alt"></i> Call</a>
+      <a id="mobile-btn-whatsapp" href="https://wa.me/919566750694" target="_blank" class="btn btn-whatsapp btn-sm"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom: 12px;">
+            <img src="assets/images/logo.png" alt="Sri Properties Logo">
+            <div class="brand-text-block">
+              <span class="brand-title">SRI <span>PROPERTIES</span></span>
+              <span class="brand-subtitle">Luxury Real Estate</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Sri Properties is Hosur's distinguished real estate firm. Offering verified residential plots, luxury villas, apartments, and prime commercial investments.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+            <li><a href="buy.html"><i class="fas fa-angle-right"></i> Buy Property</a></li>
+            <li><a href="rent.html"><i class="fas fa-angle-right"></i> Rent Property</a></li>
+            <li><a href="sell.html"><i class="fas fa-angle-right"></i> Sell Property</a></li>
+            <li><a href="about.html"><i class="fas fa-angle-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Locations Covered</h4>
+          <ul class="footer-links">
+            <li><a href="buy.html?location=Hosur"><i class="fas fa-angle-right"></i> Hosur, Tamil Nadu</a></li>
+            <li><a href="buy.html?location=Bengaluru"><i class="fas fa-angle-right"></i> Bengaluru, Karnataka</a></li>
+            <li><a href="buy.html?location=Chennai"><i class="fas fa-angle-right"></i> Chennai, Tamil Nadu</a></li>
+            <li><a href="buy.html?type=Commercial+Properties"><i class="fas fa-angle-right"></i> Commercial Hubs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Sri Property, Hosur, Tamil Nadu, India</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-user"></i>
+              <span>Owner Pavithra</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <span><a href="tel:9566750694" style="color: inherit;">+91 9566750694</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <span><a href="https://wa.me/919566750694" target="_blank" style="color: inherit;">+91 9566750694</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sri Properties. All Rights Reserved. Managed by Owner Pavithra, Hosur, Tamil Nadu.</p>
+        <p>Premium Real Estate Website</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919566750694" class="whatsapp-fab" id="floating-wa-btn" target="_blank" aria-label="WhatsApp Enquiry">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/properties-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    let currentProp = null;
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const propId = parseInt(urlParams.get('id')) || 1; // Default to ID 1 (Luxury Villa Hosur)
+
+      currentProp = propertiesData.find(p => p.id === propId) || propertiesData[0];
+
+      // Populate details
+      document.title = `${currentProp.title} – ${currentProp.location} | Sri Properties`;
+      document.getElementById('breadcrumb-title').textContent = currentProp.title;
+      document.getElementById('prop-category-badge').textContent = currentProp.category;
+      document.getElementById('prop-title').textContent = currentProp.title;
+      document.getElementById('prop-address').textContent = currentProp.fullAddress;
+      document.getElementById('prop-price').textContent = currentProp.priceFormatted;
+
+      document.getElementById('spec-beds').textContent = currentProp.bedrooms > 0 ? `${currentProp.bedrooms} BHK` : "Commercial / Open";
+      document.getElementById('spec-baths').textContent = currentProp.bathrooms > 0 ? `${currentProp.bathrooms} Baths` : "Restrooms Avail.";
+      document.getElementById('spec-area').textContent = `${currentProp.areaSqFt} sq.ft`;
+      document.getElementById('spec-parking').textContent = currentProp.parking;
+
+      document.getElementById('prop-description').textContent = currentProp.description;
+
+      // Amenities
+      const amenitiesContainer = document.getElementById('prop-amenities');
+      amenitiesContainer.innerHTML = currentProp.amenities.map(a => `
+        <div class="amenity-item">
+          <i class="fas fa-check-circle"></i>
+          <span>${a}</span>
+        </div>
+      `).join('');
+
+      // Gallery Images
+      const mainImg = document.getElementById('main-gallery-img');
+      const thumbsContainer = document.getElementById('gallery-thumbs');
+        mainImg.src = currentProp.images[0];
+        mainImg.onerror = function () {
+            this.onerror = null;
+            this.src = 'assets/images/placeholder.jpg';   // put any default image here
+        };
+      mainImg.alt = currentProp.title;
+
+      thumbsContainer.innerHTML = currentProp.images.map((imgUrl, idx) => `
+       <img src="${imgUrl}" class="gallery-thumb" alt="${currentProp.title} photo ${idx + 1}"
+     onclick="switchGalleryImg('${imgUrl}')" onerror="this.remove()">
+      `).join('');
+
+      // WhatsApp Buttons
+      const rawPhone = (currentProp.agent && currentProp.agent.rawPhone) ? currentProp.agent.rawPhone : '919566750694';
+      const waText = encodeURIComponent(`Hello Owner Pavithra, I am enquiring about ${currentProp.title} (${currentProp.priceFormatted}) in ${currentProp.location} located at Sri Property, Hosur, Tamil Nadu. Please provide more details.`);
+      const waUrl = `https://wa.me/${rawPhone}?text=${waText}`;
+      
+      const btnWa = document.getElementById('btn-whatsapp-agent');
+      if (btnWa) btnWa.href = waUrl;
+      const floatingWa = document.getElementById('floating-wa-btn');
+      if (floatingWa) floatingWa.href = waUrl;
+      const mobileWa = document.getElementById('mobile-btn-whatsapp');
+      if (mobileWa) mobileWa.href = waUrl;
+
+      // Direct Phone Call Buttons
+      const callPhone = (currentProp.agent && currentProp.agent.rawPhone) ? currentProp.agent.rawPhone : '9566750694';
+      const btnCallAgent = document.getElementById('btn-call-agent');
+      if (btnCallAgent) btnCallAgent.href = `tel:${callPhone}`;
+      const consultantPhoneLink = document.getElementById('consultant-phone-link');
+      if (consultantPhoneLink) consultantPhoneLink.href = `tel:${callPhone}`;
+
+      // Google Map Embed, Address Sync & Open in Maps Link
+      const mapDisplay = document.getElementById('map-address-display');
+      if (mapDisplay) {
+        mapDisplay.textContent = `${currentProp.fullAddress}. Situated in a prime, high-growth corridor with supreme accessibility.`;
+      }
+      const mapIframe = document.getElementById('maps-iframe');
+      if (mapIframe) {
+        mapIframe.src = `https://maps.google.com/maps?q=${encodeURIComponent(currentProp.fullAddress || currentProp.location)}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+      }
+      const openMapsLink = document.getElementById('open-in-maps-link');
+      if (openMapsLink) {
+        openMapsLink.href = `https://maps.google.com/?q=${encodeURIComponent(currentProp.fullAddress || currentProp.location)}`;
+      }
+    });
+
+    function switchGalleryImg(src) {
+      document.getElementById('main-gallery-img').src = src;
+    }
+  </script>
+</body>
+</html>

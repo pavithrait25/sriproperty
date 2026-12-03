@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy Properties – Luxury Villas, Apartments & Plots | Sri Properties Hosur</title>
+  <meta name="description" content="Explore verified properties for sale in Hosur, Bengaluru and Chennai. Filter by budget, bedrooms, and location with Sri Properties. Managed by Owner Pavithra.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="header-topbar">
+    <div class="container topbar-content">
+      <div class="topbar-info">
+        <a href="tel:9566750694"><i class="fas fa-phone-alt"></i> +91 9566750694</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@sriproperties.com"
+           target="_blank">
+            Contact@SriProperties.com
+        </a>
+        <span><i class="fas fa-map-marker-alt"></i> Sri Property, Hosur, Tamil Nadu, India</span>
+      </div>
+      <div class="topbar-badge">
+        <i class="fas fa-certificate"></i> Direct Owner Pavithra Listings
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navbar -->
+  <nav class="site-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/logo.png" alt="Sri Properties Logo">
+        <div class="brand-text-block">
+          <span class="brand-title">SRI <span>PROPERTIES</span></span>
+          <span class="brand-subtitle">Luxury Real Estate</span>
+        </div>
+      </a>
+
+      <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="buy.html" class="nav-link active">Buy Property</a>
+        <a href="rent.html" class="nav-link">Rent Property</a>
+        <a href="sell.html" class="nav-link">Sell Property</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="tel:9566750694" class="nav-contact-item">
+          <i class="fas fa-phone-volume"></i> 9566750694
+        </a>
+        <a href="contact.html" class="btn btn-primary nav-cta">Get in Touch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Banner -->
+  <section style="background: linear-gradient(rgba(11,25,44,0.85), rgba(11,25,44,0.92)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80') center/cover; padding: 60px 0; color: #fff; text-align: center;">
+    <div class="container">
+      <span class="section-tag"><i class="fas fa-key"></i> Properties For Sale</span>
+      <h1 class="hero-title" style="font-size: 2.8rem; margin-bottom: 10px;">Buy Your <span>Dream Home</span></h1>
+      <p class="hero-subtitle" style="margin-bottom: 0;">Verified luxury villas, modern apartments, plots & commercial hubs in Hosur & vicinity.</p>
+    </div>
+  </section>
+
+  <!-- Search & Filter Controls -->
+  <section style="padding: 40px 0 20px; background: #fff; border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <form id="filter-form" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) auto; gap: 16px; align-items: flex-end;">
+        
+        <div class="search-field">
+          <label style="color: var(--primary-navy);"><i class="fas fa-home text-gold"></i> Property Type</label>
+          <select id="buy-type" style="background: #fff; color: var(--text-dark); border: 1.5px solid var(--border-color);">
+            <option value="">All Categories</option>
+            <option value="Luxury Villas">Luxury Villas</option>
+            <option value="Apartments">Apartments</option>
+            <option value="Independent Houses">Independent Houses</option>
+            <option value="Residential Plots">Residential Plots</option>
+            <option value="Commercial Properties">Commercial Properties</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label style="color: var(--primary-navy);"><i class="fas fa-map-marker-alt text-sky"></i> Location</label>
+          <select id="buy-location" style="background: #fff; color: var(--text-dark); border: 1.5px solid var(--border-color);">
+            <option value="">All Locations</option>
+            <option value="Hosur">Hosur</option>
+            <option value="Bengaluru">Bengaluru</option>
+            <option value="Chennai">Chennai</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label style="color: var(--primary-navy);"><i class="fas fa-tags text-gold"></i> Price Range</label>
+          <select id="buy-budget" style="background: #fff; color: var(--text-dark); border: 1.5px solid var(--border-color);">
+            <option value="">Any Budget</option>
+            <option value="under-60">Under ₹60 Lakhs</option>
+            <option value="60-90">₹60 Lakhs - ₹90 Lakhs</option>
+            <option value="above-90">₹90 Lakhs and Above</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label style="color: var(--primary-navy);"><i class="fas fa-bed text-gold"></i> Bedrooms</label>
+          <select id="buy-bedrooms" style="background: #fff; color: var(--text-dark); border: 1.5px solid var(--border-color);">
+            <option value="">Any Bedrooms</option>
+            <option value="3">3+ BHK</option>
+            <option value="4">4+ BHK</option>
+          </select>
+        </div>
+
+        <button type="button" id="reset-filter-btn" class="btn btn-outline" style="height: 48px; border-color: var(--primary-navy); color: var(--primary-navy);">
+          <i class="fas fa-undo"></i> Reset
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Properties Grid Section -->
+  <section class="properties-section">
+    <div class="container">
+      <div class="properties-filter-bar">
+        <div class="filter-count" id="buy-count-display">Showing Properties For Sale</div>
+        <div style="font-size: 0.9rem; color: var(--text-muted);">
+          <i class="fas fa-check text-gold"></i> Clear Title Deeds • Bank Loan Assistance Available
+        </div>
+      </div>
+
+      <div class="property-grid" id="buy-properties-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Buy Through Us Section -->
+  <section style="background: #fff; padding: 70px 0; border-top: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Direct Transparency</span>
+        <h2 class="section-title">The Sri Properties Buyer Guarantee</h2>
+        <p class="section-subtitle">We protect your investment with rigorous due diligence, clear title checks and genuine pricing directly overseen by Owner Pavithra.</p>
+      </div>
+
+      <div class="why-us-grid">
+        <div class="why-feature-card" style="background: var(--off-white); border-color: var(--border-color); color: var(--text-dark);">
+          <div class="why-icon-box" style="background: rgba(197, 168, 128, 0.15);"><i class="fas fa-file-contract"></i></div>
+          <h3 class="why-title" style="color: var(--primary-navy);">DTCP / RERA Verified</h3>
+          <p class="why-desc" style="color: var(--text-muted);">Every property meets statutory government regulations with zero encumbrance.</p>
+        </div>
+        <div class="why-feature-card" style="background: var(--off-white); border-color: var(--border-color); color: var(--text-dark);">
+          <div class="why-icon-box" style="background: rgba(14, 165, 233, 0.15);"><i class="fas fa-university"></i></div>
+          <h3 class="why-title" style="color: var(--primary-navy);">Nationalized Bank Loans</h3>
+          <p class="why-desc" style="color: var(--text-muted);">Pre-approved loans with SBI, HDFC, ICICI and leading nationalized banks.</p>
+        </div>
+        <div class="why-feature-card" style="background: var(--off-white); border-color: var(--border-color); color: var(--text-dark);">
+          <div class="why-icon-box" style="background: rgba(197, 168, 128, 0.15);"><i class="fas fa-handshake"></i></div>
+          <h3 class="why-title" style="color: var(--primary-navy);">Owner Pavithra Support</h3>
+          <p class="why-desc" style="color: var(--text-muted);">Personalized site visits and transparent guidance without confusing middle layers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom: 12px;">
+            <img src="assets/images/logo.png" alt="Sri Properties Logo">
+            <div class="brand-text-block">
+              <span class="brand-title">SRI <span>PROPERTIES</span></span>
+              <span class="brand-subtitle">Luxury Real Estate</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Sri Properties – Connecting discerning buyers with exceptional properties in Hosur, Bengaluru and Chennai.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="buy.html">Buy Property</a></li>
+            <li><a href="rent.html">Rent Property</a></li>
+            <li><a href="sell.html">Sell Property</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Property Types</h4>
+          <ul class="footer-links">
+            <li><a href="buy.html?type=Luxury+Villas">Luxury Villas</a></li>
+            <li><a href="buy.html?type=Apartments">Apartments</a></li>
+            <li><a href="buy.html?type=Independent+Houses">Independent Houses</a></li>
+            <li><a href="buy.html?type=Commercial+Properties">Commercial Hubs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Sri Property, Hosur, Tamil Nadu, India</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-user"></i>
+              <span>Owner Pavithra</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <span><a href="tel:9566750694" style="color: inherit;">+91 9566750694</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sri Properties. All Rights Reserved. Managed by Owner Pavithra.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919566750694?text=Hello%20Owner%20Pavithra,%20I%20am%20looking%20to%20buy%20a%20property%20in%20Hosur." class="whatsapp-fab" target="_blank" aria-label="WhatsApp Enquiry">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/properties-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('buy-properties-grid');
+      const countDisplay = document.getElementById('buy-count-display');
+      const typeSelect = document.getElementById('buy-type');
+      const locSelect = document.getElementById('buy-location');
+      const budgetSelect = document.getElementById('buy-budget');
+      const bedSelect = document.getElementById('buy-bedrooms');
+      const resetBtn = document.getElementById('reset-filter-btn');
+
+      // Read URL params
+      const urlParams = new URLSearchParams(window.location.search);
+      const urlType = urlParams.get('type');
+      const urlLoc = urlParams.get('location');
+
+      if (urlType) typeSelect.value = urlType;
+      if (urlLoc) locSelect.value = urlLoc;
+
+      function filterAndRender() {
+        const type = typeSelect.value;
+        const loc = locSelect.value;
+        const budget = budgetSelect.value;
+        const beds = bedSelect.value;
+
+        // Buy listings only
+        let filtered = propertiesData.filter(p => p.purpose === 'buy');
+
+        if (type) {
+          filtered = filtered.filter(p => p.category === type);
+        }
+        if (loc) {
+          filtered = filtered.filter(p => p.location.toLowerCase().includes(loc.toLowerCase()));
+        }
+        if (budget) {
+          if (budget === 'under-60') filtered = filtered.filter(p => p.price < 6000000);
+          else if (budget === '60-90') filtered = filtered.filter(p => p.price >= 6000000 && p.price <= 9000000);
+          else if (budget === 'above-90') filtered = filtered.filter(p => p.price > 9000000);
+        }
+        if (beds) {
+          filtered = filtered.filter(p => p.bedrooms >= parseInt(beds));
+        }
+
+        if (filtered.length === 0) {
+          grid.innerHTML = `
+            <div style="grid-column: 1 / -1; text-align: center; padding: 60px 20px; background: #fff; border-radius: 12px; border: 1px dashed var(--border-color);">
+              <i class="fas fa-search text-gold" style="font-size: 3rem; margin-bottom: 16px;"></i>
+              <h3 class="font-heading" style="color: var(--primary-navy);">No Properties Found</h3>
+              <p class="text-muted" style="margin-bottom: 20px;">Try adjusting your filters or contact Owner Pavithra directly for custom availability in Hosur.</p>
+              <a href="contact.html" class="btn btn-navy">Ask Owner Pavithra</a>
+            </div>
+          `;
+          countDisplay.textContent = '0 Properties Found';
+        } else {
+          grid.innerHTML = filtered.map(p => createPropertyCard(p)).join('');
+          countDisplay.textContent = `Showing ${filtered.length} Properties For Sale`;
+        }
+      }
+
+      // Filter events
+      typeSelect.addEventListener('change', filterAndRender);
+      locSelect.addEventListener('change', filterAndRender);
+      budgetSelect.addEventListener('change', filterAndRender);
+      bedSelect.addEventListener('change', filterAndRender);
+
+      resetBtn.addEventListener('click', () => {
+        typeSelect.value = '';
+        locSelect.value = '';
+        budgetSelect.value = '';
+        bedSelect.value = '';
+        filterAndRender();
+      });
+
+      filterAndRender();
+    });
+  </script>
+</body>
+</html>

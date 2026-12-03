@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent Properties – Modern Homes & Penthouses | Sri Properties Hosur</title>
+  <meta name="description" content="Find premium residential rental houses and luxury apartments in Hosur and Bengaluru. Verified rentals managed by Owner Pavithra.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="header-topbar">
+    <div class="container topbar-content">
+      <div class="topbar-info">
+        <a href="tel:9566750694"><i class="fas fa-phone-alt"></i> +91 9566750694</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@sriproperties.com"
+           target="_blank">
+            Contact@SriProperties.com
+        </a>
+        <span><i class="fas fa-map-marker-alt"></i> Sri Property, Hosur, Tamil Nadu, India</span>
+      </div>
+      <div class="topbar-badge">
+        <i class="fas fa-key"></i> Verified Rental Agreements & Prompt Move-in
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav class="site-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/logo.png" alt="Sri Properties Logo">
+        <div class="brand-text-block">
+          <span class="brand-title">SRI <span>PROPERTIES</span></span>
+          <span class="brand-subtitle">Luxury Real Estate</span>
+        </div>
+      </a>
+
+      <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="buy.html" class="nav-link">Buy Property</a>
+        <a href="rent.html" class="nav-link active">Rent Property</a>
+        <a href="sell.html" class="nav-link">Sell Property</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="tel:9566750694" class="nav-contact-item">
+          <i class="fas fa-phone-volume"></i> 9566750694
+        </a>
+        <a href="contact.html" class="btn btn-primary nav-cta">Get in Touch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Banner -->
+  <section style="background: linear-gradient(rgba(11,25,44,0.85), rgba(11,25,44,0.92)), url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1600&q=80') center/cover; padding: 60px 0; color: #fff; text-align: center;">
+    <div class="container">
+      <span class="section-tag"><i class="fas fa-home"></i> Premium Rentals</span>
+      <h1 class="hero-title" style="font-size: 2.8rem; margin-bottom: 10px;">Find Rental <span>Homes & Apartments</span></h1>
+      <p class="hero-subtitle" style="margin-bottom: 0;">Comfortable, secure and family-friendly rental residences in Hosur and Bengaluru.</p>
+    </div>
+  </section>
+
+  <!-- Filter Strip -->
+  <section style="padding: 30px 0 10px; background: #fff; border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+        <div class="filter-pills" id="rent-filter-pills">
+          <button class="pill-btn active" data-location="all">All Locations</button>
+          <button class="pill-btn" data-location="Hosur">Hosur Only</button>
+          <button class="pill-btn" data-location="Bengaluru">Bengaluru Only</button>
+        </div>
+        <div id="rent-count" class="filter-count">Showing Rental Properties</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rentals Grid -->
+  <section class="properties-section">
+    <div class="container">
+      <div class="property-grid" id="rent-properties-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Tenant Benefits -->
+  <section style="padding: 70px 0; background: #ffffff; border-top: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Renting Made Effortless</span>
+        <h2 class="section-title">Why Rent with Sri Properties?</h2>
+        <p class="section-subtitle">We guarantee legally vetted tenancy agreements, prompt handovers, and clear deposit terms.</p>
+      </div>
+
+      <div class="why-us-grid">
+        <div class="why-feature-card" style="background: var(--off-white); border-color: var(--border-color); color: var(--text-dark);">
+          <div class="why-icon-box"><i class="fas fa-file-signature"></i></div>
+          <h3 class="why-title" style="color: var(--primary-navy);">Standard Rental Agreements</h3>
+          <p class="why-desc" style="color: var(--text-muted);">Equitable lease terms with transparent security deposit clauses and fair renewal policies.</p>
+        </div>
+        <div class="why-feature-card" style="background: var(--off-white); border-color: var(--border-color); color: var(--text-dark);">
+          <div class="why-icon-box"><i class="fas fa-spray-can"></i></div>
+          <h3 class="why-title" style="color: var(--primary-navy);">Move-in Inspection</h3>
+          <p class="why-desc" style="color: var(--text-muted);">Freshly painted, sanitized homes with verified electrical and plumbing fittings prior to handover.</p>
+        </div>
+        <div class="why-feature-card" style="background: var(--off-white); border-color: var(--border-color); color: var(--text-dark);">
+          <div class="why-icon-box"><i class="fas fa-headset"></i></div>
+          <h3 class="why-title" style="color: var(--primary-navy);">Owner Pavithra Point of Contact</h3>
+          <p class="why-desc" style="color: var(--text-muted);">Direct line to Owner Pavithra (+91 9566750694) for any questions or fast move-in requests.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom: 12px;">
+            <img src="assets/images/logo.png" alt="Sri Properties Logo">
+            <div class="brand-text-block">
+              <span class="brand-title">SRI <span>PROPERTIES</span></span>
+              <span class="brand-subtitle">Luxury Real Estate</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Sri Properties – Hosur's leading real estate brand for buying, renting, and selling property.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="buy.html">Buy Property</a></li>
+            <li><a href="rent.html">Rent Property</a></li>
+            <li><a href="sell.html">Sell Property</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Popular Searches</h4>
+          <ul class="footer-links">
+            <li><a href="rent.html">Hosur 2BHK Rentals</a></li>
+            <li><a href="buy.html?type=Luxury+Villas">Hosur Luxury Villas</a></li>
+            <li><a href="buy.html?type=Apartments">Bengaluru Flats</a></li>
+            <li><a href="buy.html?type=Commercial+Properties">Hosur Commercial</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Sri Property, Hosur, Tamil Nadu, India</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-user"></i>
+              <span>Owner Pavithra</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <span><a href="tel:9566750694" style="color: inherit;">+91 9566750694</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sri Properties. All Rights Reserved. Managed by Owner Pavithra.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919566750694?text=Hello%20Owner%20Pavithra,%20I%20am%20looking%20for%20a%20rental%20property%20in%20Hosur." class="whatsapp-fab" target="_blank" aria-label="WhatsApp Enquiry">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/properties-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('rent-properties-grid');
+      const countLabel = document.getElementById('rent-count');
+
+      function renderRentals(location = 'all') {
+        let rentals = propertiesData.filter(p => p.purpose === 'rent');
+        if (location !== 'all') {
+          rentals = rentals.filter(p => p.location.toLowerCase() === location.toLowerCase());
+        }
+        grid.innerHTML = rentals.map(p => createPropertyCard(p)).join('');
+        countLabel.textContent = `Showing ${rentals.length} Rental Properties`;
+      }
+
+      renderRentals('all');
+
+      const pillBtns = document.querySelectorAll('#rent-filter-pills .pill-btn');
+      pillBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          pillBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderRentals(btn.getAttribute('data-location'));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

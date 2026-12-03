@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Properties – Premium Real Estate in Hosur, Bengaluru & Chennai</title>
+  <meta name="description" content="Discover premium luxury villas, apartments, independent houses, and commercial properties in Hosur, Bengaluru, and Chennai with Sri Properties. Managed by Owner Pavithra.">
+  
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="header-topbar">
+    <div class="container topbar-content">
+      <div class="topbar-info">
+        <a href="tel:9566750694"><i class="fas fa-phone-alt"></i> +91 9566750694</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@sriproperties.com"
+           target="_blank">
+            Contact@SriProperties.com
+        </a>
+        <span><i class="fas fa-map-marker-alt"></i> Sri Property, Hosur, Tamil Nadu, India</span>
+      </div>
+      <div class="topbar-badge">
+        <i class="fas fa-certificate"></i> Verified Luxury Listings & DTCP Layouts
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navbar -->
+  <nav class="site-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Sri Properties Home">
+        <img src="assets/images/logo.png" alt="Sri Properties Logo">
+        <div class="brand-text-block">
+          <span class="brand-title">SRI <span>PROPERTIES</span></span>
+          <span class="brand-subtitle">Luxury Real Estate</span>
+        </div>
+      </a>
+
+      <div class="mobile-toggle" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="buy.html" class="nav-link">Buy Property</a>
+        <a href="rent.html" class="nav-link">Rent Property</a>
+        <a href="sell.html" class="nav-link">Sell Property</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="tel:9566750694" class="nav-contact-item">
+          <i class="fas fa-phone-volume"></i> 9566750694
+        </a>
+        <a href="contact.html" class="btn btn-primary nav-cta">Get in Touch</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-overlay-decor"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-crown"></i> Hosur • Bengaluru • Chennai Luxury Portfolios
+      </div>
+      <h1 class="hero-title">Find Your <span>Dream Property</span></h1>
+      <p class="hero-subtitle">Discover beautiful homes, apartments and commercial spaces crafted for refined living and high capital appreciation.</p>
+
+      <!-- Glass-effect Search Box -->
+      <div class="search-box-wrapper">
+        <div class="search-tabs">
+          <button type="button" class="search-tab-btn active" data-purpose="all">All Properties</button>
+          <button type="button" class="search-tab-btn" data-purpose="buy">Buy</button>
+          <button type="button" class="search-tab-btn" data-purpose="rent">Rent</button>
+        </div>
+
+        <form id="hero-search-form" class="search-form-grid" action="buy.html" method="GET">
+          <input type="hidden" name="purpose" id="search-purpose" value="all">
+          
+          <div class="search-field">
+            <label for="search-type"><i class="fas fa-home"></i> Property Type</label>
+            <select id="search-type" name="type">
+              <option value="">All Types</option>
+              <option value="Luxury Villas">Luxury Villas</option>
+              <option value="Apartments">Apartments</option>
+              <option value="Independent Houses">Independent Houses</option>
+              <option value="Residential Plots">Residential Plots</option>
+              <option value="Commercial Properties">Commercial Properties</option>
+              <option value="Rental Properties">Rental Properties</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="search-location"><i class="fas fa-map-marker-alt"></i> Location</label>
+            <select id="search-location" name="location">
+              <option value="">All Locations</option>
+              <option value="Hosur">Hosur (Tamil Nadu)</option>
+              <option value="Bengaluru">Bengaluru (Karnataka)</option>
+              <option value="Chennai">Chennai (Tamil Nadu)</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="search-min-budget"><i class="fas fa-tag"></i> Min Budget</label>
+            <select id="search-min-budget" name="minBudget">
+              <option value="">Any Min</option>
+              <option value="10000">₹10,000</option>
+              <option value="25000">₹25,000</option>
+              <option value="3000000">₹30 Lakhs</option>
+              <option value="5000000">₹50 Lakhs</option>
+              <option value="8000000">₹80 Lakhs</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="search-max-budget"><i class="fas fa-tags"></i> Max Budget</label>
+            <select id="search-max-budget" name="maxBudget">
+              <option value="">Any Max</option>
+              <option value="20000">₹20,000</option>
+              <option value="50000">₹50,000</option>
+              <option value="6000000">₹60 Lakhs</option>
+              <option value="10000000">₹1 Crore</option>
+              <option value="20000000">₹2 Crore+</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary search-submit-btn">
+            <i class="fas fa-search"></i> Search
+          </button>
+        </form>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">450+</span>
+          <span class="stat-label">Properties Sold</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Verified Titles</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">98%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Properties Section -->
+  <section class="properties-section" id="featured-properties">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-star"></i> Handpicked Selection</span>
+        <h2 class="section-title">Featured Properties</h2>
+        <p class="section-subtitle">Explore our elite selection of luxury villas, premium apartments and prime commercial buildings with verified legal titles.</p>
+      </div>
+
+      <!-- Filter pills on Home -->
+      <div class="properties-filter-bar">
+        <div class="filter-pills" id="home-filter-pills">
+          <button class="pill-btn active" data-filter="all">All Properties</button>
+          <button class="pill-btn" data-filter="Luxury Villas">Luxury Villas</button>
+          <button class="pill-btn" data-filter="Apartments">Apartments</button>
+          <button class="pill-btn" data-filter="Independent Houses">Independent Houses</button>
+          <button class="pill-btn" data-filter="Commercial Properties">Commercial</button>
+          <button class="pill-btn" data-filter="Rental Properties">Rental Homes</button>
+        </div>
+        <div class="filter-count" id="properties-count">Showing 6 Featured Properties</div>
+      </div>
+
+      <!-- Property Cards Grid -->
+      <div class="property-grid" id="properties-container">
+        <!-- Rendered via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Property Categories Section -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-layer-group"></i> Diversified Portfolio</span>
+        <h2 class="section-title">Property Categories</h2>
+        <p class="section-subtitle">Whether looking for a gated community villa, prime residential plot or high-yield commercial space, we cater to every need.</p>
+      </div>
+
+      <div class="categories-grid">
+        <a href="buy.html?type=Luxury+Villas" class="category-card">
+          <img class="category-bg" src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80" alt="Luxury Villas">
+          <div class="category-content">
+            <i class="fas fa-hotel category-icon"></i>
+            <h3 class="category-title">Luxury Villas</h3>
+            <span class="category-desc">Explore prestigious enclaves in Hosur & Bengaluru <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="buy.html?type=Apartments" class="category-card">
+          <img class="category-bg" src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" alt="Apartments">
+          <div class="category-content">
+            <i class="fas fa-building category-icon"></i>
+            <h3 class="category-title">Apartments</h3>
+            <span class="category-desc">2BHK, 3BHK & Luxury High-rise towers <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="buy.html?type=Independent+Houses" class="category-card">
+          <img class="category-bg" src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80" alt="Independent Houses">
+          <div class="category-content">
+            <i class="fas fa-home category-icon"></i>
+            <h3 class="category-title">Independent Houses</h3>
+            <span class="category-desc">100% Vaastu compliant individual homes <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="buy.html?type=Residential+Plots" class="category-card">
+          <img class="category-bg" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="Residential Plots">
+          <div class="category-content">
+            <i class="fas fa-map category-icon"></i>
+            <h3 class="category-title">Residential Plots</h3>
+            <span class="category-desc">DTCP & RERA approved gated layouts in Hosur <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="buy.html?type=Commercial+Properties" class="category-card">
+          <img class="category-bg" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Commercial Properties">
+          <div class="category-content">
+            <i class="fas fa-briefcase category-icon"></i>
+            <h3 class="category-title">Commercial Properties</h3>
+            <span class="category-desc">Showrooms, office towers & prime frontage <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="rent.html" class="category-card">
+          <img class="category-bg" src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=800&q=80" alt="Rental Properties">
+          <div class="category-content">
+            <i class="fas fa-key category-icon"></i>
+            <h3 class="category-title">Rental Properties</h3>
+            <span class="category-desc">Family houses & executive apartments to rent <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-us-section">
+    <div class="container">
+      <div class="section-header" style="text-align: center;">
+        <span class="section-tag" style="background: rgba(255,255,255,0.1); color: var(--accent-gold-light);"><i class="fas fa-shield-alt"></i> The Sri Properties Distinction</span>
+        <h2 class="section-title" style="color: #fff;">Why Choose Sri Properties?</h2>
+        <p class="section-subtitle" style="color: var(--text-light);">We combine decades of local market mastery with deep integrity, offering seamless end-to-end guidance for buyers, sellers and tenants.</p>
+      </div>
+
+      <div class="why-us-grid">
+        <div class="why-feature-card">
+          <div class="why-icon-box"><i class="fas fa-check-double"></i></div>
+          <h3 class="why-title">Verified Properties</h3>
+          <p class="why-desc">Every listing undergoes comprehensive legal verification, DTCP/RERA approvals, and clear encumbrance checks.</p>
+        </div>
+
+        <div class="why-feature-card">
+          <div class="why-icon-box"><i class="fas fa-user-tie"></i></div>
+          <h3 class="why-title">Trusted Property Experts</h3>
+          <p class="why-desc">Led by Owner Pavithra, our knowledgeable consultants offer honest advisory tailored to your financial goals.</p>
+        </div>
+
+        <div class="why-feature-card">
+          <div class="why-icon-box"><i class="fas fa-hand-holding-usd"></i></div>
+          <h3 class="why-title">Transparent Pricing</h3>
+          <p class="why-desc">No hidden commissions or inflated prices. 100% direct negotiation and clear documentation from start to keys handover.</p>
+        </div>
+
+        <div class="why-feature-card">
+          <div class="why-icon-box"><i class="fas fa-headset"></i></div>
+          <h3 class="why-title">Professional Support</h3>
+          <p class="why-desc">Dedicated assistance across site visits, documentation, bank loan approvals, and final registration formalities.</p>
+        </div>
+
+        <div class="why-feature-card">
+          <div class="why-icon-box"><i class="fas fa-search-location"></i></div>
+          <h3 class="why-title">Easy Property Search</h3>
+          <p class="why-desc">Intuitive search filters and instant WhatsApp connect let you find and view ideal properties without hassle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about-section" id="about-us">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images-cluster">
+          <img class="about-img-main" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Sri Properties Luxury Residence">
+          <img class="about-img-sub" src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=600&q=80" alt="Interior Design">
+          <div class="about-experience-badge">
+            <span class="exp-years">15+</span>
+            <span class="exp-text">Years Trust</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag"><i class="fas fa-building"></i> About Sri Properties</span>
+          <h2 class="section-title">Hosur's Benchmark for Premium Real Estate Excellence</h2>
+          <p>
+            Welcome to <strong>Sri Properties</strong>, your premier real estate destination based in Hosur, Tamil Nadu. We specialize in curating high-end residential villas, premium modern apartments, DTCP approved layout plots, and landmark commercial spaces across Hosur, Bengaluru, and Chennai.
+          </p>
+          <p>
+            Founded on the pillars of transparency, legal integrity, and customer-first service, our mission is to turn property acquisitions into joyful, rewarding experiences. Whether you are seeking your family's forever home or an asset with lucrative rental yields, Sri Properties is your reliable partner.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item"><i class="fas fa-check-circle"></i> 100% Clear Titles & Deeds</div>
+            <div class="highlight-item"><i class="fas fa-check-circle"></i> Prime Growth Corridors</div>
+            <div class="highlight-item"><i class="fas fa-check-circle"></i> Direct Owner Negotiations</div>
+            <div class="highlight-item"><i class="fas fa-check-circle"></i> Complete Bank Loan Support</div>
+          </div>
+
+          <div class="owner-card-mini">
+            <div class="owner-avatar">
+              <i class="fas fa-user-shield text-gold" style="font-size: 2.2rem;"></i>
+            </div>
+            <div class="owner-info">
+              <h4>Owner Pavithra</h4>
+              <p>Founder & Principal Real Estate Consultant • Hosur, Tamil Nadu</p>
+              <a href="tel:9566750694" style="color: var(--sky-blue); font-weight: 600; font-size: 0.9rem;">
+                <i class="fas fa-phone-alt"></i> Direct: +91 9566750694
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials Section -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-comment-dots"></i> Client Experiences</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Read feedback from satisfied families, entrepreneurs and investors who found their ideal property through Sri Properties.</p>
+        <div style="font-size: 0.85rem; color: var(--accent-gold-dark); font-weight: 600; margin-top: 8px;">
+          (Demo Testimonials • Scroll horizontally to explore more reviews)
+        </div>
+      </div>
+
+      <!-- Horizontal Scrollable Container -->
+      <div class="testimonials-scroll-wrapper" id="testimonials-container">
+        <!-- Rendered via JS -->
+      </div>
+      <div class="scroll-indicator-hint">
+        <i class="fas fa-arrow-left"></i> Drag or scroll to view more reviews <i class="fas fa-arrow-right"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Enquiry Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-envelope-open-text"></i> Connect With Us</span>
+        <h2 class="section-title">Get in Touch with Sri Properties</h2>
+        <p class="section-subtitle">Have questions or want to schedule an exclusive site visit? Our lead consultant Owner Pavithra is ready to assist you.</p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Contact Info Card -->
+        <div class="contact-info-card">
+          <h3>Office & Direct Reach</h3>
+          <p>Feel free to visit our Hosur office or call directly. We are at your service 7 days a week.</p>
+
+          <div class="contact-channels">
+            <div class="contact-item">
+              <div class="contact-icon-circle"><i class="fas fa-map-marked-alt"></i></div>
+              <div class="contact-item-text">
+                <h5>Office Address</h5>
+                <p>Sri Property, Hosur, Tamil Nadu, India</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-circle"><i class="fas fa-user-circle"></i></div>
+              <div class="contact-item-text">
+                <h5>Owner & Consultant</h5>
+                <p>Owner Pavithra</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-circle"><i class="fas fa-phone-alt"></i></div>
+              <div class="contact-item-text">
+                <h5>Phone Number</h5>
+                <p><a href="tel:9566750694">+91 9566750694</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-circle"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-item-text">
+                <h5>WhatsApp Enquiries</h5>
+                <p><a href="https://wa.me/919566750694?text=Hello%20Owner%20Pavithra,%20I%20would%20like%20to%20enquire%20about%20Sri%20Properties." target="_blank">+91 9566750694</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-circle"><i class="fas fa-envelope"></i></div>
+              <div class="contact-item-text">
+                <h5>Email Address</h5>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@sriproperties.com"
+   target="_blank">
+    Contact@SriProperties.com
+</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/919566750694?text=Hello%20Owner%20Pavithra,%20I%20am%20interested%20in%20properties%20in%20Hosur." target="_blank" class="btn btn-whatsapp" style="width: 100%;">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp Now
+          </a>
+        </div>
+
+        <!-- Contact & Enquiry Form -->
+        <div class="contact-form-container">
+          <h3 class="font-heading" style="font-size: 1.6rem; color: var(--primary-navy); margin-bottom: 8px;">Send an Enquiry</h3>
+          <p class="text-muted" style="margin-bottom: 24px; font-size: 0.95rem;">Fill out the form below and Owner Pavithra will get back to you within a few hours.</p>
+
+          <form id="general-enquiry-form" onsubmit="handleGeneralEnquiry(event)">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contact-name">Full Name *</label>
+                <input type="text" id="contact-name" name="name" placeholder="e.g. R. Venkatesh" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-phone">Phone Number *</label>
+                <input type="tel" id="contact-phone" name="phone" placeholder="e.g. 9566750694" required pattern="[0-9+ -]{10,15}">
+              </div>
+
+              <div class="form-group full-width">
+                <label for="contact-interest">Property Interest *</label>
+                <select id="contact-interest" name="interest" required>
+                  <option value="">Select Category / Property of Interest</option>
+                  <option value="Luxury Villa in Hosur">Luxury Villa – Hosur (₹85 Lakhs)</option>
+                  <option value="Modern 3BHK in Bengaluru">Modern 3BHK Apartment – Bengaluru (₹65 Lakhs)</option>
+                  <option value="Premium Independent House in Hosur">Premium Independent House – Hosur (₹55 Lakhs)</option>
+                  <option value="Luxury Apartment in Chennai">Luxury Apartment – Chennai (₹95 Lakhs)</option>
+                  <option value="Commercial Property in Hosur">Commercial Property – Hosur (₹1.2 Crore)</option>
+                  <option value="Modern Rental House in Hosur">Modern Rental House – Hosur (₹15,000/mo)</option>
+                  <option value="Residential Plot in Hosur">Residential Plots</option>
+                  <option value="Selling My Property">I Want to Sell My Property</option>
+                  <option value="General Consultation">General Property Consultation</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="contact-message">Your Message</label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Mention your requirements, preferred budget, or site visit availability..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%; padding: 15px; font-size: 1.05rem; display: flex; align-items: center; justify-content: center; gap: 10px;">
+              <i class="fab fa-whatsapp" style="font-size: 1.3rem;"></i> Send Enquiry on WhatsApp
+            </button>
+
+            <div id="form-status-alert" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom: 12px;">
+            <img src="assets/images/logo.png" alt="Sri Properties Logo">
+            <div class="brand-text-block">
+              <span class="brand-title">SRI <span>PROPERTIES</span></span>
+              <span class="brand-subtitle">Luxury Real Estate</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Your trusted real estate partner in Hosur, Bengaluru and Chennai. Committed to transparency, legal excellence, and unmatched client satisfaction.
+          </p>
+          <div class="footer-social-links">
+              <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://youtube.com" target="_blank"  aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+            <li><a href="buy.html"><i class="fas fa-angle-right"></i> Buy Property</a></li>
+            <li><a href="rent.html"><i class="fas fa-angle-right"></i> Rent Property</a></li>
+            <li><a href="sell.html"><i class="fas fa-angle-right"></i> Sell Property</a></li>
+            <li><a href="about.html"><i class="fas fa-angle-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Property Categories</h4>
+          <ul class="footer-links">
+            <li><a href="buy.html?type=Luxury+Villas"><i class="fas fa-angle-right"></i> Luxury Villas</a></li>
+            <li><a href="buy.html?type=Apartments"><i class="fas fa-angle-right"></i> Apartments</a></li>
+            <li><a href="buy.html?type=Independent+Houses"><i class="fas fa-angle-right"></i> Independent Houses</a></li>
+            <li><a href="buy.html?type=Residential+Plots"><i class="fas fa-angle-right"></i> Residential Plots</a></li>
+            <li><a href="buy.html?type=Commercial+Properties"><i class="fas fa-angle-right"></i> Commercial Properties</a></li>
+            <li><a href="rent.html"><i class="fas fa-angle-right"></i> Rental Properties</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Sri Property, Hosur, Tamil Nadu, India</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-user"></i>
+              <span>Owner Pavithra</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <span><a href="tel:9566750694" style="color: inherit;">+91 9566750694</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <span><a href="https://wa.me/919566750694" target="_blank" style="color: inherit;">+91 9566750694</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-envelope"></i>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@sriproperties.com"target="_blank"> Contact@SriProperties.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sri Properties. All Rights Reserved. Managed by Owner Pavithra, Hosur, Tamil Nadu.</p>
+        <p>Premium Real Estate Website • Built with Quality & Integrity</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action -->
+  <a href="https://wa.me/919566750694?text=Hello%20Owner%20Pavithra,%20I%20have%20an%20enquiry%20regarding%20Sri%20Properties." class="whatsapp-fab" target="_blank" aria-label="WhatsApp Enquiry">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- JavaScript Files -->
+  <script src="js/properties-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize Home page elements
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('properties-container');
+      const countLabel = document.getElementById('properties-count');
+      
+      // Render first 6 featured properties
+      function renderProperties(filterCategory = 'all') {
+        let list = propertiesData.slice(0, 6);
+        if (filterCategory !== 'all') {
+          list = list.filter(p => p.category === filterCategory);
+        }
+        
+        container.innerHTML = list.map(p => createPropertyCard(p)).join('');
+        countLabel.textContent = `Showing ${list.length} Properties`;
+      }
+
+      renderProperties('all');
+
+      // Home Filter Pills
+      const pillBtns = document.querySelectorAll('#home-filter-pills .pill-btn');
+      pillBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          pillBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderProperties(btn.getAttribute('data-filter'));
+        });
+      });
+
+      // Hero Tab Buttons (Buy / Rent / All)
+      const tabBtns = document.querySelectorAll('.search-tab-btn');
+      const purposeInput = document.getElementById('search-purpose');
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          tabBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const purpose = btn.getAttribute('data-purpose');
+          purposeInput.value = purpose;
+          const searchForm = document.getElementById('hero-search-form');
+          if (purpose === 'rent') {
+            searchForm.action = 'rent.html';
+          } else {
+            searchForm.action = 'buy.html';
+          }
+        });
+      });
+
+      // Render Testimonials
+      const testContainer = document.getElementById('testimonials-container');
+      testContainer.innerHTML = testimonialsData.map(t => `
+        <div class="testimonial-card">
+          <i class="fas fa-quote-right quote-icon"></i>
+          <div class="test-stars">
+            ${Array(t.rating).fill('<i class="fas fa-star"></i>').join('')}
+          </div>
+          <p class="test-text">"${t.comment}"</p>
+          <div class="test-author">
+            <img src="${t.avatar}" alt="${t.name}" class="test-avatar" loading="lazy">
+            <div class="author-info">
+              <h4>${t.name}</h4>
+              <span>${t.role}</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    });
+
+    // Handle Contact Form Submission
+    function handleGeneralEnquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const phone = document.getElementById('contact-phone').value.trim();
+      const interest = document.getElementById('contact-interest').value;
+      const message = document.getElementById('contact-message').value.trim();
+      const alertBox = document.getElementById('form-status-alert');
+
+      if (!name || !phone || !interest) {
+        alertBox.className = 'form-status error';
+        alertBox.textContent = 'Please fill out all required fields marked with *.';
+        return;
+      }
+
+      // Format WhatsApp Message
+      let waMessage = `*New Property Enquiry - Sri Properties*\n\n`;
+      waMessage += `*Name:* ${name}\n`;
+      waMessage += `*Phone:* ${phone}\n`;
+      waMessage += `*Interested In:* ${interest}\n`;
+      if (message) {
+        waMessage += `*Message:* ${message}\n`;
+      }
+      waMessage += `\n_Sent via Sri Properties Website Form_`;
+
+      const waUrl = `https://wa.me/919566750694?text=${encodeURIComponent(waMessage)}`;
+
+      // Open WhatsApp directly
+      window.open(waUrl, '_blank');
+
+      alertBox.className = 'form-status success';
+      alertBox.innerHTML = `
+        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+          <i class="fab fa-whatsapp" style="color: #25d366; font-size: 1.25rem;"></i>
+          <strong>WhatsApp message opened!</strong>
+        </div>
+        Your enquiry regarding <em>"${interest}"</em> has been prepared for Owner Pavithra (+91 9566750694).<br>
+        If WhatsApp did not open automatically, 
+        <a href="${waUrl}" target="_blank" style="color: #128c7e; font-weight: 700; text-decoration: underline;">
+          click here to send on WhatsApp
+        </a>.
+      `;
+
+      e.target.reset();
+      showToast("Redirecting to WhatsApp...");
+    }
+  </script>
+</body>
+</html>
